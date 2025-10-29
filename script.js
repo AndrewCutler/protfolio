@@ -60,10 +60,10 @@ window.addEventListener('scroll', function() {
     const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
     
     if (scrollTop > 100) {
-        header.style.background = 'rgba(15, 23, 42, 0.98)';
+        header.style.background = '#103112';
         header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.3)';
     } else {
-        header.style.background = 'rgba(15, 23, 42, 0.95)';
+        header.style.background = '#103112';
         header.style.boxShadow = 'none';
     }
     
