@@ -101,6 +101,7 @@ p {
 
 .nav-links a:hover {
 	color: #3bf68f;
+    text-decoration: none;
 }
 
 .nav-links a::after {
@@ -365,16 +366,6 @@ p {
 	border-radius: 2px;
 }
 
-.section-title-mini {
-	font-size: 1.25rem;
-    margin-bottom: 2rem;
-    margin-top: 0.5rem;
-}
-
-.section-title-mini::after {
-	width: 40px;
-}
-
 /* About Section */
 .about-content {
 	display: grid;
@@ -510,13 +501,13 @@ p {
 	cursor: pointer;
 }
 
-.resume a {
+a {
 	color: inherit;
 	text-decoration: inherit;
 	cursor: pointer;
 }
 
-.resume a:hover {
+a:hover {
 	text-decoration: underline;
 }
 
