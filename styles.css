@@ -512,6 +512,15 @@ a:hover {
 }
 
 /* Projects */
+.projects-intro {
+	max-width: 42rem;
+	margin: -2rem auto 2.75rem;
+	text-align: center;
+	color: #94b8a8;
+	line-height: 1.65;
+	font-size: 1.0625rem;
+}
+
 .projects-grid {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
@@ -579,6 +588,15 @@ a:hover {
 }
 
 /* Contact */
+.contact-intro {
+	max-width: 36rem;
+	margin: -2rem auto 2rem;
+	text-align: center;
+	color: #94b8a8;
+	line-height: 1.65;
+	font-size: 1.0625rem;
+}
+
 .contact-content {
 	display: grid;
 	grid-template-columns: 1fr 1fr;
