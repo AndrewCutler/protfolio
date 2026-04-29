@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Andrew Cutler - Web Developer</title>
+		<title>Andrew Cutler — Software Architect & Systems Design</title>
 		<link rel="stylesheet" href="styles.css" />
 		<link
 			rel="stylesheet"
@@ -38,13 +38,14 @@
 			<section class="hero">
 				<div class="hero-content">
 					<h2 class="hero-title">
-						<span class="text-gradient">Web Developer</span>
-						<br />Building Modern Solutions
+						<span class="text-gradient">Software Architect</span>
+						<br />Systems That Hold Up Under Scale
 					</h2>
 					<p class="hero-description">
-						Specializing in .NET, Angular, React, and enterprise
-						development. Creating scalable web applications with
-						clean architecture.
+						I translate complex domains into service boundaries,
+						stable APIs, and deployment-ready platforms—grounded
+						in .NET, modern web stacks, and data-intensive
+						enterprise environments.
 					</p>
 					<div class="hero-actions">
 						<a href="#projects" class="btn btn-primary gradient"
@@ -87,11 +88,11 @@
 								><span class="code-comma">,</span>
 							</div>
 							<div class="code-line code-indent">
-								<span class="code-string">'React'</span
+								<span class="code-string">'platform reliability'</span
 								><span class="code-comma">,</span>
 							</div>
 							<div class="code-line code-indent">
-								<span class="code-string">'SQL Server'</span>
+								<span class="code-string">'.NET & data platforms'</span>
 							</div>
 							<div class="code-line">
 								<span class="code-bracket">]</span>
@@ -107,53 +108,56 @@
 					<div class="about-content">
 						<div class="about-text">
 							<p>
-								I'm a passionate web developer with expertise in
-								enterprise-level applications. I love building
-								scalable solutions using modern technologies and
-								best practices.
+								I work at the intersection of product intent and
+								technical feasibility: clarifying bounded
+								contexts, defining contracts between services and
+								teams, and making trade-offs explicit before code
+								accumulates entropy.
 							</p>
 							<p>
-								My focus areas include .NET development,
-								frontend frameworks like Angular and React,
-								database design with SQL Server, and creating
-								clean, maintainable architectures.
+								My toolkit spans distributed systems patterns on
+								.NET, pragmatic API and data modeling (including
+								SQL Server at scale), and front-end ecosystems
+								(Angular, React) where architecture shows up as
+								standards, testability, and release safety—not
+								just component libraries.
 							</p>
-							<div class="about-text">
-								<p>
-									In my spare time, I'm a passionate web
-									developer with expertise in enterprise-level
-									applications. I love building scalable
-									solutions using modern technologies and best
-									practices.
-								</p>
-							</div>
+							<p>
+								Outside of client work I still build side
+								projects to stress-test ideas: real-time
+								coordination, integration boundaries, and
+								pipelines that have to fail gracefully when the
+								network or models misbehave.
+							</p>
 						</div>
 						<div class="skills-grid">
 							<div class="skill-card">
-								<h3>.NET Development</h3>
+								<h3>Systems &amp; Services</h3>
 								<p>
-									Enterprise applications, APIs, and backend
-									services
+									Service boundaries, integration contracts,
+									and evolution paths for modular backends
 								</p>
 							</div>
 							<div class="skill-card">
-								<h3>Frontend</h3>
+								<h3>Platforms &amp; UX</h3>
 								<p>
-									Angular, React, modern CSS, and responsive
-									design
+									Angular and React as long-lived surfaces:
+									conventions, testing, and delivery pipelines
 								</p>
 							</div>
 							<div class="skill-card">
-								<h3>Database</h3>
+								<h3>Data &amp; Persistence</h3>
 								<p>
-									SQL Server, data modeling, and optimization
+									SQL Server–centric modeling, integrity, and
+									performance-aware schema design
 								</p>
 							</div>
 							<div class="skill-card">
-								<h3>Architecture</h3>
+								<h3>Architecture Discipline</h3>
 								<p>
-									Clean code, SOLID principles, and scalable
-									design
+									Design docs, operational clarity, SOLID—and
+									ownership that survives onboarding and
+									refactors
 								</p>
 							</div>
 						</div>
@@ -172,6 +176,43 @@
 								<p class="timeline-company">Fusion Health</p>
 								<p class="timeline-date">2023 - Present</p>
 								<ul>
+									<li>
+										Designed service boundaries, domain
+										ownership, and API contracts across
+										distributed EHR systems supporting
+										regulated clinical workflows
+									</li>
+									<li>
+										Defined data models, database schemas,
+										and deployment strategies for services
+										spanning multiple clinical and
+										operational domains
+									</li>
+									<li>
+										Served as technical lead for new feature
+										development within specialized domains,
+										performing technical discovery and
+										creating design documents
+									</li>
+									<li>
+										Led initiatives to improve developer
+										experience, including code generation,
+										linting standards, test coverage, and
+										GitLab CI/CD pipelines
+									</li>
+									<li>
+										Defined engineering standards across
+										Angular and React platforms including
+										state management, testing strategy, code
+										generation, coding standards, and
+										deployment workflows
+									</li>
+									<li>
+										Mentored junior engineers and conducted
+										technical interviews for senior and
+										mid-level candidates
+									</li>
+									<!--                                     
 									<li>
 										Develop, architect, test and maintain an
 										array of single page applications using
@@ -214,7 +255,7 @@
 									<li>
 										Conduct technical assessments for
 										prospective engineering hires
-									</li>
+									</li> -->
 								</ul>
 							</div>
 						</div>
@@ -237,7 +278,12 @@
 
 			<section id="projects" class="section">
 				<div class="container">
-					<h2 class="section-title">Projects</h2>
+					<h2 class="section-title">Selected Builds</h2>
+					<p class="projects-intro">
+						Small systems I use to explore runtime behavior,
+						integration seams, and how much complexity belongs in
+						each tier—not toy CRUD demos.
+					</p>
 					<div class="projects-grid">
 						<article class="project-card">
 							<div class="project-image">
@@ -258,15 +304,16 @@
 									</a>
 								</h3>
 								<p>
-									Online chess platform that allows players to
-									practice time scrambles with random
-									endgames. Features both human vs human and
-									human vs computer gameplay modes.
+									Event-driven chess server plus clients for
+									human-vs-human and engine play—a place to
+									reason about connection lifetimes, coherent
+									match state across WebSockets, and where the
+									board logic should live versus the UI.
 								</p>
 								<div class="project-tech">
 									<span class="tech-tag">Go</span>
 									<span class="tech-tag">JavaScript</span>
-									<span class="tech-tag">Web sockets</span>
+									<span class="tech-tag">WebSockets</span>
 								</div>
 							</div>
 						</article>
@@ -288,9 +335,11 @@
 									</a>
 								</h3>
 								<p>
-									Chrome extension that uses AI and text
-									summarization to parse and summarize any web
-									page.
+									Extension-shaped client over arbitrary DOM:
+									extract usable text, route it through an
+									external summarization model, and keep the UX
+									sane when sites are messy—integration and
+									failure containment more than markup polish.
 								</p>
 								<div class="project-tech">
 									<span class="tech-tag">JavaScript</span>
@@ -344,6 +393,10 @@
 			<section id="contact" class="section section-alt">
 				<div class="container">
 					<h2 class="section-title">Get In Touch</h2>
+					<p class="contact-intro">
+						Open to conversations about architecture, platform design,
+						and high-stakes integration work—reach me here.
+					</p>
 					<div class="contact-methods">
 						<div class="contact-method">
 							<span class="contact-icon"
@@ -374,10 +427,10 @@
 							></span>
 							<span
 								><a
-									href="https://github.com/AndrewCutler"
+									href="https://gitea.com/andrewcutler"
 									target="_blank"
 									rel="noopener noreferrer"
-									>github.com/andrewcutler</a
+									>gitea.com/andrewcutler</a
 								></span
 							>
 						</div>
@@ -388,7 +441,7 @@
 
 		<footer class="footer">
 			<div class="container">
-				<p>&copy; 2024 Andrew Cutler</p>
+				<p>&copy; 2026 Andrew Cutler</p>
 			</div>
 		</footer>
 
