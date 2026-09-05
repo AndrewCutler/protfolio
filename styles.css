@@ -521,6 +521,17 @@ a:hover {
 	font-size: 1.0625rem;
 }
 
+.project-group + .project-group {
+	margin-top: 4.5rem;
+}
+
+.project-group-title {
+	margin-bottom: 1.5rem;
+	color: #3bf6ed;
+	font-size: 1.35rem;
+	text-align: left;
+}
+
 .projects-grid {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
@@ -569,6 +580,30 @@ a:hover {
 .project-content p {
 	margin-bottom: 1.5rem;
 	color: #94a3b8;
+}
+
+.project-content .project-company {
+	margin-top: -0.5rem;
+	color: #3bf6ed;
+	font-size: 0.95rem;
+	font-weight: 600;
+}
+
+.project-card--professional {
+	display: grid;
+	grid-template-columns: minmax(220px, 0.65fr) minmax(0, 1.35fr);
+}
+
+.project-card--professional .project-image {
+	height: 100%;
+	min-height: 260px;
+}
+
+.project-card--professional .project-placeholder {
+	font-size: 2rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	color: #3bf6ed;
 }
 
 .project-tech {
@@ -749,6 +784,15 @@ a:hover {
 
 	.projects-grid {
 		grid-template-columns: 1fr;
+	}
+
+	.project-card--professional {
+		grid-template-columns: 1fr;
+	}
+
+	.project-card--professional .project-image {
+		height: 160px;
+		min-height: 0;
 	}
 
 	.contact-content {
