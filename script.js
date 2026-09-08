@@ -64,10 +64,10 @@ window.addEventListener('scroll', function () {
 	const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
 
 	if (scrollTop > 100) {
-		header.style.background = '#103112';
+		header.style.background = '#1b211e';
 		header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.3)';
 	} else {
-		header.style.background = '#103112';
+		header.style.background = '#1b211e';
 		header.style.boxShadow = 'none';
 	}
 
