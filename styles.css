@@ -10,7 +10,12 @@ html {
 }
 
 body {
-	font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+	font-family:
+		'Inter',
+		-apple-system,
+		BlinkMacSystemFont,
+		'Segoe UI',
+		Roboto,
 		sans-serif;
 	line-height: 1.6;
 	color: #e2e8f0;
@@ -101,7 +106,7 @@ p {
 
 .nav-links a:hover {
 	color: #3bf68f;
-    text-decoration: none;
+	text-decoration: none;
 }
 
 .nav-links a::after {
@@ -155,7 +160,8 @@ p {
 	left: 0;
 	right: 0;
 	bottom: 0;
-	background: radial-gradient(
+	background:
+		radial-gradient(
 			circle at 20% 80%,
 			rgba(59, 246, 115, 0.1) 0%,
 			transparent 50%
@@ -422,7 +428,7 @@ p {
 }
 
 .skill-card:hover {
-	transform: translateY(-5px);
+	transform: translateY(-2px);
 	border-color: #3bf6ed;
 	box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
 }
@@ -534,7 +540,7 @@ a:hover {
 
 .projects-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
 	gap: 2rem;
 }
 
@@ -548,19 +554,43 @@ a:hover {
 }
 
 .project-card:hover {
-	transform: translateY(-5px);
+	transform: translateY(-2px);
 	border-color: #3bf6ed;
 	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
 }
 
 .project-image {
 	height: 200px;
-	background: #33554f;
 	display: flex;
 	align-items: center;
 	justify-content: center;
 	position: relative;
 	overflow: hidden;
+	background-repeat: no-repeat;
+	background-size: contain;
+	background-position: center;
+    cursor: pointer;
+}
+
+.must-go-faster {
+	background-image: url('must-go-faster.gif');
+}
+
+.scissors {
+	background-image: url('scissors-desktop.gif');
+	animation: rotate-background 12s infinite;
+}
+
+@keyframes rotate-background {
+	0%,
+	49.99% {
+		background-image: url('scissors-desktop.gif');
+	}
+
+	50%,
+	100% {
+		background-image: url('scissors-mobile.gif');
+	}
 }
 
 .project-placeholder {
@@ -590,8 +620,7 @@ a:hover {
 }
 
 .project-card--professional {
-	display: grid;
-	grid-template-columns: minmax(220px, 0.65fr) minmax(0, 1.35fr);
+	display: block;
 }
 
 .project-card--professional .project-image {
@@ -783,10 +812,6 @@ a:hover {
 	}
 
 	.projects-grid {
-		grid-template-columns: 1fr;
-	}
-
-	.project-card--professional {
 		grid-template-columns: 1fr;
 	}
 
